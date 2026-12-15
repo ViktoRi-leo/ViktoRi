@@ -2,7 +2,7 @@ import { Callout } from 'nextra/components'
 
 # Загрузчик прошивки логгера
 
-Загрузчик – промежуточная прошивка для ESP8266/ESP32. Через неё устанавливается прошивка [LogiViktori](/docs/logger/logi-viktori) или [ULoger](/docs/logger/loger-uklon) из `.bin` файла, без необходимости компилировать исходный код.
+Загрузчик – промежуточная прошивка для ESP8266/ESP32. Через неё устанавливается прошивка [LogiViktori](/docs/logger/logi-viktori) или [Uklon Loger](/docs/logger/loger-uklon) из `.bin` файла, без необходимости компилировать исходный код.
 
 ![Веб-интерфейс загрузчика прошивки](/images/proshivka/LogiUploader.webp)
 
@@ -10,7 +10,7 @@ import { Callout } from 'nextra/components'
 
 ## Когда использовать
 
-- Первая прошивка логгера – на ESP ещё нет прошивки LogiViktori или ULoger
+- Первая прошивка логгера – на ESP ещё нет прошивки LogiViktori или Uklon Loger
 - Восстановление – если прошивка логгера повреждена и OTA-обновление недоступно
 
 ## Что понадобится
@@ -18,7 +18,7 @@ import { Callout } from 'nextra/components'
 - [Arduino IDE](/docs/proshivka/arduino-ide) с установленным ядром для ESP8266 или ESP32
 - ESP-модуль (Wemos D1 Mini, ESP32 и т.д.)
 - USB-кабель
-- `.bin` файл прошивки логгера (LogiViktori или ULoger)
+- `.bin` файл прошивки логгера (LogiViktori или Uklon Loger)
 
 ## Прошивка загрузчика
 
@@ -40,7 +40,7 @@ import { Callout } from 'nextra/components'
 4. Нажать «Прошить»
 5. Дождаться завершения – на экране появится сообщение «Прошивка загружена! Устройство перезагружается...»
 
-После перезагрузки ESP запустится уже с прошивкой логгера (LogiViktori или ULoger). Загрузчик больше не нужен – он заменяется прошивкой логгера.
+После перезагрузки ESP запустится уже с прошивкой логгера (LogiViktori или Uklon Loger). Загрузчик больше не нужен – он заменяется прошивкой логгера.
 
 <Callout type="warning">
   Выбирать нужно файл с расширением `.bin`. Загрузчик принимает только этот формат.
@@ -55,6 +55,6 @@ import { Callout } from 'nextra/components'
 После установки прошивки логгера:
 
 - **LogiViktori** – подготовить SD-карту (скопировать папку `web`) и настроить Wi-Fi. Подробнее – в разделе [LogiViktori](/docs/logger/logi-viktori)
-- **ULoger** – скопировать файлы на SD-карту и настроить подключение. Подробнее – в разделе [ULoger](/docs/logger/loger-uklon)
+- **Uklon Loger** – скопировать файлы на SD-карту и настроить подключение. Подробнее – в разделе [Uklon Loger](/docs/logger/loger-uklon)
 
 Все дальнейшие обновления прошивки можно делать через OTA – в веб-интерфейсе логгера, без повторного подключения USB.
