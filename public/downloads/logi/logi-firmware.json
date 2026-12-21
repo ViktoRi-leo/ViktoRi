@@ -1,14 +1,14 @@
 {
-  "version": "2.3.0",
-  "web": "web_u2-3-0.zip",
+  "version": "2.4.0",
+  "web": "web_u2-4-0.zip",
   "firmwares": [
-    { "label": "ESP8266 (Wemos D1 Mini)", "file": "esp8266_v2-3-0_firmware.bin" },
-    { "label": "ESP32 (Wemos D1 Mini32)", "file": "esp32_v2-3-0_firmware.bin" },
-    { "label": "ESP32 (classic RX3/TX1)", "file": "esp32_rx3_tx1_v2-3-0_firmware.bin" },
-    { "label": "ESP32 (inverted RX1/TX3)", "file": "esp32_inverted_rx1_tx3_v2-3-0_firmware.bin" },
-    { "label": "ESP32-S2 (Lolin S2 Mini)", "file": "esp32s2_v2-3-0_firmware.bin" },
-    { "label": "ESP32-S3", "file": "esp32s3_v2-3-0_firmware.bin" },
-    { "label": "ESP32-WROVER-B (RX26/TX25)", "file": "esp32_wrover_rx26_tx25_v2-3-0_firmware.bin" }
+    { "label": "ESP8266 (Wemos D1 Mini)", "file": "esp8266_v2-4-0_firmware.bin" },
+    { "label": "ESP32 (Wemos D1 Mini32)", "file": "esp32_v2-4-0_firmware.bin" },
+    { "label": "ESP32 (classic RX3/TX1)", "file": "esp32_rx3_tx1_v2-4-0_firmware.bin" },
+    { "label": "ESP32 (inverted RX1/TX3)", "file": "esp32_inverted_rx1_tx3_v2-4-0_firmware.bin" },
+    { "label": "ESP32-S2 (Lolin S2 Mini)", "file": "esp32s2_v2-4-0_firmware.bin" },
+    { "label": "ESP32-S3", "file": "esp32s3_v2-4-0_firmware.bin" },
+    { "label": "ESP32-WROVER-B (RX26/TX25)", "file": "esp32_wrover_rx26_tx25_v2-4-0_firmware.bin" }
   ],
   "downloads": [
     {
